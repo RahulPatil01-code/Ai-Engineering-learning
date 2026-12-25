@@ -4,8 +4,8 @@ A structured, six-month journey toward becoming an Applied AI Engineer.
 
 ## Timeline
 
-- Start: December 23, 2026
-- Target: June 22, 2027
+- Start: December 25, 2026
+- Target: June 25, 2027
 - Commitment: 6 hours/day, 6 days/week
 
 ## Objective
