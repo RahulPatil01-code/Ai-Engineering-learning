@@ -1,0 +1,6 @@
+# .count() method counts the occurance. 
+
+numbers = (10,20,30,20,40)
+
+
+print(numbers.count(20))
